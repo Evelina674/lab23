@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\carcomputergood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\carcomputergood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\gpsmoduleref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\gpsmoduleref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\radiotunerref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\radiotunerref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\engineunitref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\engineunitref.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\igps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\igps.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\iradio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\iradio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\afterrefactor\\ienginecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\afterrefactor\\ienginecontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\beforerefactor\\carcomputerbad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\beforerefactor\\carcomputerbad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\beforerefactor\\gpsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\beforerefactor\\gpsmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\beforerefactor\\radiotuner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\beforerefactor\\radiotuner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\beforerefactor\\engineunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\beforerefactor\\engineunit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|c:\\users\\admin\\source\\repos\\lab23\\lab23\\lab23\\beforerefactor\\ivehiclesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{256A8653-D2A7-4A94-B693-FCBFCEFF6979}|lab23\\lab23.csproj|solutionrelative:lab23\\beforerefactor\\ivehiclesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarComputerGood.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\CarComputerGood.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\CarComputerGood.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\CarComputerGood.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\CarComputerGood.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAzwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:32:21.347Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GpsModuleRef.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\GpsModuleRef.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\GpsModuleRef.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\GpsModuleRef.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\GpsModuleRef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:31:08.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\Program.cs",
+              "RelativeDocumentMoniker": "lab23\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\Program.cs",
+              "RelativeToolTip": "lab23\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:17:42.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RadioTunerRef.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\RadioTunerRef.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\RadioTunerRef.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\RadioTunerRef.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\RadioTunerRef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:30:05.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EngineUnitRef.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\EngineUnitRef.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\EngineUnitRef.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\EngineUnitRef.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\EngineUnitRef.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:29:05.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IGps.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IGps.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\IGps.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IGps.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\IGps.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:28:10.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IRadio.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IRadio.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\IRadio.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IRadio.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\IRadio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:27:02.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEngineControl.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IEngineControl.cs",
+              "RelativeDocumentMoniker": "lab23\\AfterRefactor\\IEngineControl.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\AfterRefactor\\IEngineControl.cs",
+              "RelativeToolTip": "lab23\\AfterRefactor\\IEngineControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:26:13.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CarComputerBad.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\CarComputerBad.cs",
+              "RelativeDocumentMoniker": "lab23\\BeforeRefactor\\CarComputerBad.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\CarComputerBad.cs",
+              "RelativeToolTip": "lab23\\BeforeRefactor\\CarComputerBad.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:24:58.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GpsModule.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\GpsModule.cs",
+              "RelativeDocumentMoniker": "lab23\\BeforeRefactor\\GpsModule.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\GpsModule.cs",
+              "RelativeToolTip": "lab23\\BeforeRefactor\\GpsModule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:24:05.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RadioTuner.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\RadioTuner.cs",
+              "RelativeDocumentMoniker": "lab23\\BeforeRefactor\\RadioTuner.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\RadioTuner.cs",
+              "RelativeToolTip": "lab23\\BeforeRefactor\\RadioTuner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:23:18.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EngineUnit.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\EngineUnit.cs",
+              "RelativeDocumentMoniker": "lab23\\BeforeRefactor\\EngineUnit.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\EngineUnit.cs",
+              "RelativeToolTip": "lab23\\BeforeRefactor\\EngineUnit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:22:25.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IVehicleSystem.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\IVehicleSystem.cs",
+              "RelativeDocumentMoniker": "lab23\\BeforeRefactor\\IVehicleSystem.cs",
+              "ToolTip": "C:\\Users\\admin\\source\\repos\\lab23\\lab23\\lab23\\BeforeRefactor\\IVehicleSystem.cs",
+              "RelativeToolTip": "lab23\\BeforeRefactor\\IVehicleSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-23T21:21:29.031Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
